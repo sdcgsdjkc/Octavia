@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Рендеры машины ищутся по имени (getIdentifier) — не даём shrinkResources их выкинуть. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/car_front*" />

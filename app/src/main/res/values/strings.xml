@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Octavia</string>
+    <string name="widget_small">Octavia · маленький</string>
+    <string name="widget_medium">Octavia · средний</string>
+    <string name="widget_description">Охрана, температура салона и двигателя, аккумулятор</string>
+</resources>
